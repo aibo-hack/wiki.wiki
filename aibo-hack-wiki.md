@@ -1,6 +1,6 @@
 ## What is this?
 
-aiboのハック情報をここに集約して楽しいaibo hackを目指しましょう！
+aibo (2018) のハック情報をここに集約して楽しいaibo hackを目指しましょう！
 
 ## Links
 
